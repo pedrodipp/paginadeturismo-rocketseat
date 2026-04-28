@@ -1,0 +1,122 @@
+:root {
+    font-family: "Open Sans", sans-serif;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    width: 1120px;
+    margin-top: 88px;
+    margin-left: 80px;
+    background-color: #F5F4F0;
+}
+
+.headline {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: bold;
+  color: #e1624f;
+  text-transform: uppercase;
+}
+
+h1 {
+    color: #1B1B1B;
+    font-size: 36px;
+    font-weight: bold;
+    padding: 8px 0px 40px 0px;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: bold;
+    padding-bottom: 8px;
+}
+
+h3 {
+    padding-top: 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#img-principal {
+    border-radius: 28px;
+    width: 100%;
+    height: 660px;
+}
+
+.imgs {
+    margin-top: 64px;
+    border-radius: 28px;
+    height: 400px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.desc-destino {
+  font-size: 16px;
+  line-height: 22px;
+  font-style: italic; /* Muda estilo da fonte para itálico */
+  text-align: center;
+  color: #333333;
+  margin-top: 24px;
+}
+
+.desc {
+    font-size: 16px;
+    color: #333333;
+}
+
+.card {
+    width: 1120px;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 36px 0;
+  background-color: #d9d9d9;
+}
+
+ul li::marker {
+  color: #333333;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.point-historia {
+    font-weight: bold;
+    color: #0C51A7;
+}
+
+.point-casais {
+    font-weight: bold;
+    color: #591B98;
+}
+
+.point-familia {
+    font-weight: bold;
+    color: #E5245E;
+}
+
+.point-orcamento {
+    font-weight: bold;
+    color: #E95E10;
+}
+
+#rodape {
+    width: 1120px;
+    font-size: 16px;
+    color: #333333;
+}
+
+#credits {
+    padding: 65px 0 65px 0;
+    text-align: center;
+    font-size: 16px;
+    color: #333333;
+}
